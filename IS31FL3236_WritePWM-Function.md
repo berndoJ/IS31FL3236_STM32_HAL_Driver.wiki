@@ -1,6 +1,8 @@
 ### Declaration
 
-`void IS31FL3236_WritePWM(IS31FL3236_HandleTypeDef* handle, uint8_t channel, uint8_t pwm_value);`
+```c
+void IS31FL3236_WritePWM(IS31FL3236_HandleTypeDef* handle, uint8_t channel, uint8_t pwm_value);
+```
 
 ### Parameters
 - handle [`IS31FL3236_HandleTypeDef*`]: The handle instance of the IS31FL3236 chip.
