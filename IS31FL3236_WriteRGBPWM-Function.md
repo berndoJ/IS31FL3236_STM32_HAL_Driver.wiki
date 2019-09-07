@@ -6,6 +6,6 @@ void IS31FL3236_WriteRGBPWM(IS31FL3236_HandleTypeDef* handle, uint8_t rgb_channe
 
 ### Parameters
 
-- 
+- handle [`IS31FL3236_HandleTypeDef*]
 
 ### Description
