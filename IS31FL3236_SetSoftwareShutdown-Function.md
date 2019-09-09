@@ -14,7 +14,7 @@ the shutdown mode.
 ### Description
 
 This function sets the IS31FL3236 chip into the given software shutdown mode. For further
-information about shutdown modes refer to the datasheet. ([Link to IS31FL3236 Datasheet](http://www.issi.com/WW/pdf/31FL3236.pdf)
+information about shutdown modes refer to the datasheet. ([Link to IS31FL3236 Datasheet](http://www.issi.com/WW/pdf/31FL3236.pdf))
 
 ### Example
 
