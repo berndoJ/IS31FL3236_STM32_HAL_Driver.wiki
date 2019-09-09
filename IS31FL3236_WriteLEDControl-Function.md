@@ -15,7 +15,7 @@ void IS31FL3236_WriteLEDControl(IS31FL3236_HandleTypeDef* handle, uint8_t channe
 
 This function sets the LED current mode and state of a specified channel. Further
 information about the LED current mode and state can be found in the manufacturer's
-datasheet of the IS31FL3236 IC. ([Link to IS31FL3236 Datasheet](http://www.issi.com/WW/pdf/31FL3236.pdf)
+datasheet of the IS31FL3236 IC. ([Link to IS31FL3236 Datasheet](http://www.issi.com/WW/pdf/31FL3236.pdf))
 
 ### Example
 
