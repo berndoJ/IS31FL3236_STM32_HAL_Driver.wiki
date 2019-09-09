@@ -6,7 +6,7 @@ The library itself is written in C and can be used in C as well as C++ STM32 Cub
 projects.
 
 
-## Including the Library
+## Including the library
 
 The library can be added to a project by copying `is31fl3236_driver.h` to the include directory and copying `is31fl3236_driver.c` to the source directory.
 
