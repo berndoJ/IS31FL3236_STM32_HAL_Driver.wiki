@@ -1,5 +1,4 @@
-Initialisation of a new Device Handle
--------------------------------------
+## Initialisation of a new Device Handle
 
 In order to support multiple IS31FL3236 devices on the same STM32 microcontroller,
 this library uses seperately initialised handles to refer to a specific IS31FL3236
@@ -35,34 +34,30 @@ ptr_h_led_drvr_foo = &h_led_drvr_foo;
 IS31FL3236_Init(ptr_h_led_drvr_foo);
 ```
 
-Note that <code>IS31FL3236_Init</code> has to be called with a handle before the
+Note that `IS31FL3236_Init` has to be called with a handle before the
 handle gets used by any other function.
 
-The <code>IS31FL3236_Init</code> performes a device reset, disables the software
+The `IS31FL3236_Init` performes a device reset, disables the software
 device shutdown and enables the IS31FL3236 chip via the enable/SDB signal.
 
 After the initialisation the driver is operational and can be used.
 
-
-Update Cycles of the IS31FL3236
--------------------------------
+## Update Cycles of the IS31FL3236
 
 In order to allow instant switching from one configuration to another, the
 IS31FL3236 chip latches the recieved data only when an update command is sent
 to the device via the I2C bus.
 
-By calling <code>IS31FL3236_Update</code> the device latches all recieved data
+By calling `IS31FL3236_Update` the device latches all recieved data
 to the led control circuitry.
 
+## Reset, Software Shutdown and Chip Enable
 
-Reset, Software Shutdown and Chip Enable
-----------------------------------------
-
-By calling <code>IS31FL3236_Reset</code> the device gets reset. What a reset
+By calling `IS31FL3236_Reset` the device gets reset. What a reset
 command does can be read in the device datasheet of the IS31Fl3236.
 
-The <code>IS31FL3236_SetSoftwareShutdown</code> sets the software shutdown mode
+The `IS31FL3236_SetSoftwareShutdown` sets the software shutdown mode
 of the deivce.
 
-<code>IS31FL3236_SetChipEnable</code> controlls the hardware chip enable (SDB)
+`IS31FL3236_SetChipEnable` controlls the hardware chip enable (SDB)
 signal of the chip.
